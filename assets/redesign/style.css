@@ -186,3 +186,7 @@ main .entry h3 + p{margin-top:0}
 .start-page .form-row{gap:15px}
 .start-page .form-note{text-transform:none;letter-spacing:0}
 @media(max-width:800px){.eng-capabilities .editorial-split{grid-template-columns:1fr;gap:14px}}
+
+/* Match hero photography to the approved Get started image footprint. */
+main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .hero .art{width:100%;height:auto;aspect-ratio:4/3;max-width:min(100%,calc((100% - 0px)*.76190476));max-height:clamp(300px,29vw,620px);object-fit:cover;justify-self:end;border-radius:3mm}
+@media(max-width:800px){main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .hero .art{max-width:100%;aspect-ratio:3/2;justify-self:stretch}}
