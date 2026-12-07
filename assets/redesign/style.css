@@ -80,7 +80,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .home-philosophy .eyebrow{margin:0 0 10px}
 .home-philosophy .philosophy-support{border-left:1px solid rgba(121,168,143,.45);padding-left:32px;margin:0}
 .home-page .entry h3{margin-bottom:12px}
-@media(min-width:1200px){main.home-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 @media(max-width:900px){.home-pillars .three{grid-template-columns:1fr}.home-page .home-philosophy .manifesto{grid-template-columns:1fr;gap:20px}.home-philosophy .philosophy-support{border-left:0;border-top:1px solid rgba(121,168,143,.45);padding:16px 0 0}}
 @media(max-width:800px){.home-page .hero{grid-template-columns:1fr}.home-page .hero .art{aspect-ratio:5/4}}
 
@@ -106,7 +106,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .eng-process .entry .eyebrow{color:#587B69;margin-bottom:10px}
 @media(max-width:800px){.eng-capabilities .editorial-split{grid-template-columns:1fr;gap:14px}.eng-process{margin-top:24px}}
 /* Wider editorial canvas on large desktop screens only. */
-@media(min-width:1200px){main.engineering-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 /* Body typography trial — preserve editorial labels. */
 
 /* products.html */
@@ -123,7 +123,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .product-list .product-strapline{font-size:clamp(20px,1.6vw,25px);font-weight:600;line-height:1.35;letter-spacing:-.025em;margin:0 0 12px;min-height:2.7em}
 .product-list .entry p{margin:0 0 16px}
 .product-list .entry a{font-weight:600;margin-top:auto;text-underline-offset:4px}
-@media(min-width:1200px){main.products-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 @media(max-width:800px){.products-page .hero,.product-list .three{grid-template-columns:1fr}.products-page .hero .art{aspect-ratio:5/4}.product-list .product-strapline{min-height:0}.product-list .entry{padding-bottom:16px}}
 
 /* work.html */
@@ -143,7 +143,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .work-enquiry-support{border-left:1px solid rgba(121,168,143,.45);padding-left:32px}
 .work-enquiry-support p{margin:0 0 12px}
 .work-enquiry-support .button{background:#F5F2E9;color:#193D35}
-@media(min-width:1200px){main.work-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 @media(max-width:800px){.work-page .hero,.work-list .three,.work-page .work-enquiry .manifesto{grid-template-columns:1fr}.work-page .hero .art{aspect-ratio:5/4}.work-enquiry-support{border-left:0;border-top:1px solid rgba(121,168,143,.45);padding:16px 0 0}}
 
 /* about.html */
@@ -161,7 +161,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .about-belief .belief-support{border-left:1px solid rgba(121,168,143,.45);padding-left:32px;margin:0}
 .about-story{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
 .about-story h2,.about-story p:first-child{margin-top:0}
-@media(min-width:1200px){main.about-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 @media(max-width:800px){.about-page .hero,.about-values .three,.about-page .about-belief .manifesto,.about-story{grid-template-columns:1fr}.about-page .hero .art{aspect-ratio:5/4}.about-belief .belief-support{border-left:0;border-top:1px solid rgba(121,168,143,.45);padding:16px 0 0}}
 
 /* get-started.html */
@@ -175,5 +175,8 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .start-page form textarea{min-height:100px}
 .start-page aside .art{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:75% center;border-radius:3mm;max-height:clamp(300px,29vw,620px)}
 .start-page aside h3{font-weight:600;margin:16px 0 12px}
-@media(min-width:1200px){main.start-page section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
+
 @media(max-width:800px){.start-page .enquiry-layout{grid-template-columns:1fr}.start-page aside .art{aspect-ratio:3/2}}
+
+/* Shared wide desktop canvas for all six redesign pages. */
+@media(min-width:1200px){main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page,.start-page) section{padding-inline:max(4vw,calc((100vw - 1760px)/2))}}
