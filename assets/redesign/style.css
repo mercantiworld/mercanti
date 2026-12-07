@@ -37,3 +37,21 @@ img.art{border-radius:3mm}
 footer .brand{align-items:center}
 header .brand-symbol svg{width:100%;height:auto;transform:none}
 header .brand-wordmark{transform:none}
+
+/* v0.5 — Content & Composition */
+main section{padding:clamp(30px,3.4vw,56px) max(5vw,calc((100vw - 1500px)/2))}
+main .hero{grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,90px)}
+main .hero .art{max-height:540px;object-fit:cover;aspect-ratio:5/4}
+main .hero h1{font-size:clamp(42px,5.5vw,84px)}
+main h2{font-size:clamp(32px,4vw,58px)}
+main .entry{padding:22px 0}
+main .entry h3{font-size:clamp(22px,2vw,30px)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.editorial-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:28px}
+.enquiry-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.enquiry-layout aside h3{margin-top:24px}
+main .statement .manifesto{padding:clamp(24px,3vw,44px)}
+main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
+@media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){main .hero,.editorial-split,.enquiry-layout{grid-template-columns:1fr}main section{padding:32px 6vw}}
+@media(max-width:480px){.four{grid-template-columns:1fr}}
