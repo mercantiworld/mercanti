@@ -1300,3 +1300,19 @@ main.start-page aside h2 {
   font-weight: 600;
   margin: 16px 0 12px;
 }
+
+/* Corporate legal information — quiet, readable footer typography. */
+footer .footer-legal {
+  display: grid;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+footer .footer-legal small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: normal;
+  text-transform: none;
+}
