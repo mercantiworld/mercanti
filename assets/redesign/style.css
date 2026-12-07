@@ -44,7 +44,7 @@ main .entry h3{font-size:clamp(22px,2vw,30px)}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .editorial-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:28px}
 .enquiry-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
-.enquiry-layout aside h3{margin-top:24px}
+.enquiry-layout aside :is(h2,h3){margin-top:24px}
 main .statement .manifesto{padding:clamp(24px,3vw,44px)}
 main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 @media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -67,7 +67,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .home-page .home-pillars{padding-top:12px}
 .home-pillars .three{gap:clamp(18px,3vw,42px)}
 .home-pillar svg{width:36px;height:36px;display:block;margin-bottom:12px}
-.home-pillar h3{font-size:clamp(20px,1.8vw,28px);margin:0 0 12px;letter-spacing:-.035em}
+.home-pillar :is(h2,h3){font-size:clamp(20px,1.8vw,28px);margin:0 0 12px;letter-spacing:-.035em}
 .home-pillar p{margin:0 0 10px}
 .home-pillar a{font-weight:500;text-underline-offset:4px}
 .home-page .home-philosophy .manifesto{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);align-items:center;gap:32px;padding:clamp(24px,3vw,44px)}
@@ -86,7 +86,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .engineering-page .eng-capabilities{padding-top:12px}
 .eng-capabilities .four{gap:clamp(18px,3vw,42px)}
 .eng-cap svg{width:36px;height:36px;display:block;margin-bottom:12px}
-.eng-cap h3{font-size:clamp(20px,1.8vw,28px);margin:0 0 12px;letter-spacing:-.035em}
+.eng-cap :is(h2,h3){font-size:clamp(20px,1.8vw,28px);margin:0 0 12px;letter-spacing:-.035em}
 .eng-cap p{margin:0;line-height:1.5}
 .eng-capabilities .editorial-split{border-top:1px solid #193d3530;padding-top:24px;margin-top:28px;gap:32px;grid-template-columns:1.1fr 1fr}
 .eng-capabilities .editorial-split h2{font-size:clamp(30px,3.4vw,50px);margin:0}
@@ -129,8 +129,8 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .work-page .work-list{padding-top:12px}
 .work-list .three{gap:clamp(18px,3vw,42px)}
 .work-list .entry{border:0;padding:0;display:flex;flex-direction:column;align-items:flex-start}
-.work-list h3{font-size:clamp(24px,2vw,32px);font-weight:600;margin:0 0 12px}
-.work-list h4{font-size:20px;font-weight:600;margin:0 0 12px}
+.work-list :is(h2,h3){font-size:clamp(24px,2vw,32px);font-weight:600;margin:0 0 12px}
+.work-list :is(h3.work-subtitle,h4){font-size:20px;font-weight:600;margin:0 0 12px}
 .work-list .entry p{margin:0 0 16px}
 .work-list .entry a{font-weight:600;margin-top:auto;text-underline-offset:4px}
 .work-page .work-enquiry .manifesto{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;gap:32px;padding:clamp(24px,3vw,44px)}
@@ -149,7 +149,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .about-page .about-values{padding-top:12px}
 .about-values .three{gap:clamp(18px,3vw,42px)}
 .about-value svg{width:36px;height:36px;display:block;margin-bottom:12px}
-.about-value h3{font-size:clamp(20px,1.8vw,28px);font-weight:600;margin:0 0 12px}
+.about-value :is(h2,h3){font-size:clamp(20px,1.8vw,28px);font-weight:600;margin:0 0 12px}
 .about-value p{margin:0}
 .about-page .about-belief .manifesto{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;gap:32px;padding:clamp(24px,3vw,44px)}
 .about-page .about-belief h2{font-size:clamp(30px,3.4vw,52px)!important;margin:0;line-height:1.25}
@@ -169,7 +169,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 .start-page form input,.start-page form select,.start-page form textarea{font:500 16px Manrope,sans-serif;border-radius:5px}
 .start-page form textarea{min-height:100px}
 .start-page aside .art{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:75% center;border-radius:3mm;max-height:clamp(300px,29vw,620px)}
-.start-page aside h3{font-weight:600;margin:16px 0 12px}
+.start-page aside :is(h2,h3){font-weight:600;margin:16px 0 12px}
 
 @media(max-width:800px){.start-page .enquiry-layout{grid-template-columns:1fr}.start-page aside .art{aspect-ratio:3/2}}
 
@@ -178,7 +178,7 @@ main .statement .manifesto h2{font-size:clamp(32px,4vw,60px)!important}
 
 /* Global design standards — Engineering reference */
 main .hero h3{font-size:24px;font-weight:600;margin:0 0 12px}
-.home-pillar h3,.eng-cap h3,.about-value h3{font-size:clamp(20px,1.8vw,28px);font-weight:600;letter-spacing:-.035em;margin:0 0 12px}
+.home-pillar :is(h2,h3),.eng-cap :is(h2,h3),.about-value :is(h2,h3){font-size:clamp(20px,1.8vw,28px);font-weight:600;letter-spacing:-.035em;margin:0 0 12px}
 .home-pillar svg,.eng-cap svg,.about-value svg{width:36px;height:36px;display:block;margin-bottom:12px}
 main .entry h3,.eng-process .entry h3{font-weight:600;margin-bottom:12px}
 main .entry h3 + p{margin-top:0}
@@ -197,3 +197,9 @@ main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .her
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:480px){header nav{width:100%;row-gap:12px}header nav a{padding-block:6px}header nav .button{padding:10px 16px}main .hero h1{overflow-wrap:anywhere}}
+
+/* Section-level headings retain the original editorial scale. */
+main :is(.home-pillar,.eng-cap,.about-value) h2{font-size:clamp(20px,1.8vw,28px);font-weight:600;letter-spacing:-.035em;margin:0 0 12px}
+main .work-list h2{font-size:clamp(24px,2vw,32px);font-weight:600;margin:0 0 12px}
+main .work-list h3.work-subtitle{font-size:20px;font-weight:600;line-height:normal;letter-spacing:normal;margin:0 0 12px}
+main.start-page aside h2{font-size:32px;font-weight:600;margin:16px 0 12px}
