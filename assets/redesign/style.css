@@ -184,5 +184,5 @@ main .entry h3,.eng-process .entry h3{font-weight:600;margin-bottom:12px}
 main .entry h3 + p{margin-top:0}
 .brand{text-decoration:none}
 .start-page .form-row{gap:15px}
-.start-page .note{text-transform:none;letter-spacing:0}
+.start-page .form-note{text-transform:none;letter-spacing:0}
 @media(max-width:800px){.eng-capabilities .editorial-split{grid-template-columns:1fr;gap:14px}}
