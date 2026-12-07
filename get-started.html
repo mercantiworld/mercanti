@@ -51,7 +51,9 @@
         <div>
           <h1>Every great project begins with a conversation.</h1>
           <p>Tell us what you’re trying to achieve and we’ll explore how we can help.</p>
-          <form id="enquiry">
+          <form id="enquiry" action="https://formsubmit.co/enquiries@mercantiworld.com" method="POST">
+            <input type="hidden" name="_subject" value="Mercantiworld — New project enquiry"/>
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden/>
             <label>What brings you to Mercantiworld?
               <select name="interest">
                 <option>Bespoke software engineering</option>
@@ -73,9 +75,10 @@
             </label>
             <label>Tell us a bit about your project *<textarea name="message" required=""></textarea></label>
             <div>
-              <button class="button">Let's talk about your project ↗</button>
+              <button class="button" type="submit">Let's talk about your project ↗</button>
             </div>
-            <small class="form-note">Opens your email application with your enquiry ready to send.</small>
+            <p id="enquiry-status" class="form-note" role="status" aria-live="polite"></p>
+            <small class="form-note">Your enquiry is processed by FormSubmit. Please do not include sensitive or confidential information. See our <a href="privacy.pdf">Privacy Policy</a>.</small>
           </form>
         </div>
         <aside>
