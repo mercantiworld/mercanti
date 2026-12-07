@@ -31,3 +31,9 @@ header .brand-symbol svg{transform:translateY(7px)}
 
 /* Soft architectural photography corners */
 img.art{border-radius:3mm}
+
+/* Module identity: square symbol, centred independently of the wordmark. */
+.brand svg{width:.9em;height:.9em;flex:none;vertical-align:middle}
+footer .brand{align-items:center}
+header .brand-symbol svg{width:100%;height:auto;transform:none}
+header .brand-wordmark{transform:none}
