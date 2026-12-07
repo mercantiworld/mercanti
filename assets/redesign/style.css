@@ -28,3 +28,6 @@ header .brand-wordmark{line-height:1;transform:translateY(1px)}
 
 /* Optical alignment: match the lowercase m arch and baseline. */
 header .brand-symbol svg{transform:translateY(7px)}
+
+/* Soft architectural photography corners */
+img.art{border-radius:5mm}
