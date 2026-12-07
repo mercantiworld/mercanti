@@ -17,3 +17,11 @@ header .brand{font-size:36px;font-weight:500;line-height:1;align-items:baseline;
 header .brand svg{width:.73em;height:.8176em;overflow:visible;flex:none;transform:translateY(.223em)}
 @media(max-width:800px){header{padding-inline:20px}header .brand{font-size:30px}}
 @media(max-width:480px){header{padding-inline:16px}header .brand{font-size:28px}}
+
+/* Independent header logo components */
+header .brand{display:flex;align-items:center;gap:14px;line-height:1;font-size:36px}
+header .brand-symbol{display:flex;align-items:center;justify-content:center;width:34px;flex:none}
+header .brand-symbol svg{display:block;width:34px;height:auto;transform:translateY(3px);overflow:visible}
+header .brand-wordmark{line-height:1;transform:translateY(1px)}
+@media(max-width:800px){header .brand{font-size:30px;gap:12px}header .brand-symbol,header .brand-symbol svg{width:29px}}
+@media(max-width:480px){header .brand{font-size:28px;gap:10px}header .brand-symbol,header .brand-symbol svg{width:27px}}
