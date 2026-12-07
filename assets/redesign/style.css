@@ -190,3 +190,10 @@ main .entry h3 + p{margin-top:0}
 /* Match hero photography to the approved Get started image footprint. */
 main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .hero .art{width:100%;height:auto;aspect-ratio:4/3;max-width:min(100%,calc((100% - 0px)*.76190476));max-height:clamp(300px,29vw,620px);object-fit:cover;justify-self:end;border-radius:3mm}
 @media(max-width:800px){main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .hero .art{max-width:100%;aspect-ratio:3/2;justify-self:stretch}}
+
+/* Accessible navigation and semantic hero subtitles. */
+.brand-link{text-decoration:none}
+main:is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .hero p.hero-subtitle{font-size:24px;font-weight:600;line-height:1.12;letter-spacing:-.05em;margin:0 0 12px;max-width:none}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){header nav{width:100%;row-gap:12px}header nav a{padding-block:6px}header nav .button{padding:10px 16px}main .hero h1{overflow-wrap:anywhere}}
