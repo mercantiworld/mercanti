@@ -1,0 +1,13 @@
+{
+  "name": "mercantiworld-qa",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "lighthouse": "lhci autorun"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@axe-core/playwright": "4.10.2",
+    "@lhci/cli": "0.15.1"
+  }
+}
