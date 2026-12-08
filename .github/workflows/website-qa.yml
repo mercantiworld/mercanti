@@ -1,0 +1,41 @@
+name: Website QA
+on:
+  push:
+    branches: [feature/case-studies, site-redesign, main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix qa
+      - run: npx --prefix qa playwright install --with-deps chromium firefox webkit
+      - run: npm --prefix qa test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-report
+          path: qa/playwright-report/
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix qa
+      - run: npm --prefix qa run lighthouse
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-report
+          path: qa/.lighthouseci/
+          include-hidden-files: true
