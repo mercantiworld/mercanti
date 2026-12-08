@@ -27,7 +27,7 @@ enquiry?.addEventListener('submit', async event => {
       status.textContent = 'Too many requests. Please wait a moment and try again.';
     } else if (response.ok) {
       enquiry.reset();
-      status.textContent = 'Thank you for getting in touch. We’ll be in touch shortly.';
+      status.textContent = 'Thank you for your enquiry. We’ll be in touch shortly.';
     } else {
       throw new Error('Submission unsuccessful');
     }
