@@ -4,6 +4,9 @@ on:
     branches: [feature/case-studies, site-redesign, main]
   pull_request:
   workflow_dispatch:
+concurrency:
+  group: website-qa-${{ github.event.pull_request.head.ref || github.ref_name }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -15,9 +18,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --prefix qa
-      - run: npm --prefix qa exec -- playwright install --with-deps chromium firefox webkit
-      - run: npm --prefix qa test
+      - name: Install QA dependencies
+        timeout-minutes: 5
+        run: npm install --prefix qa --no-audit --no-fund --fetch-retries=1 --fetch-timeout=60000
+      - name: Install Playwright browsers
+        timeout-minutes: 10
+        run: npm --prefix qa exec -- playwright install --with-deps chromium firefox webkit
+      - name: Run browser tests
+        timeout-minutes: 10
+        run: npm --prefix qa test
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -31,7 +40,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --prefix qa
+      - name: Install QA dependencies
+        timeout-minutes: 5
+        run: npm install --prefix qa --no-audit --no-fund --fetch-retries=1 --fetch-timeout=60000
       - run: npm --prefix qa run lighthouse
       - uses: actions/upload-artifact@v4
         if: always()
