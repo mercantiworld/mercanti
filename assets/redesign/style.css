@@ -1427,3 +1427,15 @@ header nav a,.footerlinks a { min-height: 24px; }
 @media(forced-colors:active) {
   :where(a,button,input,select,textarea):focus-visible { outline: 3px solid Highlight; }
 }
+
+
+/* Optional analytics consent — shared across the redesign. */
+.cookie-panel[hidden]{display:none}
+.cookie-panel{position:fixed;z-index:90;inset:auto 16px 16px auto;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box;background:#F5F2E9;color:#193D35;border:1px solid #79A88F;border-radius:12px;padding:24px;font:400 14px/1.6 Manrope,sans-serif}
+.cookie-panel h2{font-size:22px;font-weight:500;margin:0 0 8px;letter-spacing:-.03em}
+.cookie-panel p{margin:0 0 12px}
+.cookie-panel a{color:#193D35;text-decoration:underline;text-underline-offset:3px}
+.cookie-actions{display:flex;flex-wrap:wrap;gap:10px}
+.cookie-actions button{flex:1 1 150px;min-height:44px;border:1px solid #193D35;border-radius:8px;background:#193D35;color:#F5F2E9;font:600 14px Manrope,sans-serif;padding:10px 12px;cursor:pointer}
+.cookie-preferences{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;padding:0;min-height:24px;cursor:pointer}
+@media(max-width:480px){.cookie-panel{padding:16px}}
