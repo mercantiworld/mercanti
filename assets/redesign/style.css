@@ -1399,3 +1399,11 @@ footer .footer-legal small {
     margin-top: 30px;
   }
 }
+
+/* Real project interfaces — preserve original proportions and branding. */
+.project-preview-link{display:block;margin:16px 0 20px;text-decoration:none}
+.project-preview{display:block;width:100%;height:auto;border-radius:3mm;box-shadow:none;border:0}
+.case-study-page .case-study-visual{padding-block:clamp(20px,3vw,48px)}
+.case-study-visual figure{margin:0;max-width:1200px;margin-inline:auto}
+.case-study-visual figcaption{font-size:14px;margin-top:12px;line-height:1.5}
+.case-study-page .case-study-section{padding-block:clamp(32px,4vw,64px)}
