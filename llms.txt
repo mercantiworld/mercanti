@@ -14,14 +14,16 @@ Mercantiworld began in bespoke e-commerce engineering and now works across profe
 - [Engineering](https://mercantiworld.com/engineering.html): Bespoke software, systems and integrations, digital transformation and ongoing support.
 - [Products](https://mercantiworld.com/products.html): Specialist software products and healthcare engineering.
 - [Our work](https://mercantiworld.com/work.html): Examples across professional services, healthcare and digital commerce.
+- [Mercanti Shop case study](https://mercantiworld.com/mercanti-shop.html): Commerce architecture, pricing, payments, shipping and storefront demonstration.
+- [Ballyclare Medical case study](https://mercantiworld.com/ballyclare-medical.html): Healthcare engineering demonstration; not a live clinical service.
 - [About](https://mercantiworld.com/about.html): Company story, values and engineering philosophy.
 - [Get started](https://mercantiworld.com/get-started.html): Project enquiries and initial conversations.
 
 ## Products and selected work
 
 - [Mercanti One](https://mercantiworld.com/products.html#one): Online consultation booking and payment for professional services practices, including accountants and legal firms.
-- [Mercanti Shop](https://mercantiworld.com/products.html#shop): E-commerce experiences designed around the needs of businesses and their customers.
-- [Ballyclare Medical](https://mercantiworld.com/work.html): An example of bespoke engineering in healthcare, rather than a proprietary Mercantiworld product.
+- [Mercanti Shop](https://mercantiworld.com/mercanti-shop.html): E-commerce experiences designed around the needs of businesses and their customers.
+- [Ballyclare Medical](https://mercantiworld.com/ballyclare-medical.html): An example of bespoke engineering in healthcare, rather than a proprietary Mercantiworld product.
 
 ## Company and contact
 
