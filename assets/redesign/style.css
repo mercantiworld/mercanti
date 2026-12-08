@@ -216,7 +216,7 @@ textarea {
   min-height: 120px;
 }
 
-button: focus-visible,a:focus-visible {
+button:focus-visible,a:focus-visible {
   outline: 3px solid var(--sand);
   outline-offset: 4px;
 }
@@ -1255,7 +1255,7 @@ main: is(.home-page,.engineering-page,.products-page,.work-page,.about-page) .he
   max-width: none;
 }
 
-input: focus-visible,select:focus-visible,textarea:focus-visible {
+input:focus-visible,select:focus-visible,textarea:focus-visible {
   outline: 3px solid var(--forest);
   outline-offset: 3px;
 }
@@ -1407,3 +1407,23 @@ footer .footer-legal small {
 .case-study-visual figure{margin:0;max-width:1200px;margin-inline:auto}
 .case-study-visual figcaption{font-size:14px;margin-top:12px;line-height:1.5}
 .case-study-page .case-study-section{padding-block:clamp(32px,4vw,64px)}
+
+/* Accessibility: high-contrast focus on light and dark surfaces. */
+:where(a,button,input,select,textarea):focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--ivory);
+}
+a:focus-visible,button:focus-visible { outline-color: var(--forest); }
+:where(footer,.dark,.frame) :is(a,button):focus-visible { outline-color: var(--ivory); box-shadow: 0 0 0 3px var(--forest); }
+input,select,textarea { border-color: #587B69; }
+.skip:focus { padding: 10px 16px; z-index: 100; }
+header nav a,.footerlinks a { min-height: 24px; }
+@media(max-width:480px) {
+  .start-page .form-row { grid-template-columns: minmax(0,1fr); }
+  .enquiry-layout > *, .hero > * { min-width: 0; }
+  main,footer { overflow-wrap: anywhere; }
+}
+@media(forced-colors:active) {
+  :where(a,button,input,select,textarea):focus-visible { outline: 3px solid Highlight; }
+}
