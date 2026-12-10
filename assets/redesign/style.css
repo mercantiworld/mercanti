@@ -1439,3 +1439,10 @@ header nav a,.footerlinks a { min-height: 24px; }
 .cookie-actions button{flex:1 1 150px;min-height:44px;border:1px solid #193D35;border-radius:8px;background:#193D35;color:#F5F2E9;font:600 14px Manrope,sans-serif;padding:10px 12px;cursor:pointer}
 .cookie-preferences{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;padding:0;min-height:24px;cursor:pointer}
 @media(max-width:480px){.cookie-panel{padding:16px}}
+
+/* Secondary action for case-study hero links. */
+.case-study-page .case-study-actions .button-outline {
+  background: transparent;
+  color: var(--forest);
+  border: 1px solid var(--forest);
+}
