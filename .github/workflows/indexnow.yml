@@ -1,0 +1,53 @@
+name: IndexNow
+on:
+  push:
+    paths:
+      - '*.html'
+      - '*.txt'
+      - '*.xml'
+      - 'assets/redesign/favicon.svg'
+      - 'qa/indexnow.py'
+      - 'qa/test_seo.py'
+      - '.github/workflows/indexnow.yml'
+  pull_request:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: read
+
+jobs:
+  validate:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s qa -p 'test_seo.py'
+
+  notify:
+    if: >-
+      (github.event_name == 'deployment_status' &&
+       github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'github-pages' &&
+       (github.event.deployment.ref == 'main' || github.event.deployment.ref == 'refs/heads/main')) ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: indexnow-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+      - name: Fetch current production branch
+        run: git fetch origin main:refs/remotes/origin/main
+      - name: Validate search configuration
+        run: python3 -m unittest discover -s qa -p 'test_seo.py'
+      - name: Verify live deployment and notify IndexNow
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 qa/indexnow.py --submit

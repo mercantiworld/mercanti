@@ -1,15 +1,25 @@
+# Public search and existing AI usage permissions.
 User-agent: *
-Allow: /
 Disallow: /admin
 Disallow: /private
+Allow: /
+
+# Search crawlers
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Disallow: /admin
+Disallow: /private
+Allow: /
+
+# Existing AI training and non-search usage permissions
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /admin
+Disallow: /private
+Allow: /
 
 Sitemap: https://mercantiworld.com/sitemap.xml
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
